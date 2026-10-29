@@ -11,9 +11,9 @@ country-level recalibration as an option. See NEWS.md for details.
 
 ## Test environments
 
-* local: Ubuntu 24.04, R 4.3.3
+* local: Windows 11 x64 (build 26200), R 4.6.0 (2026-04-24 ucrt)
 * win-builder: R-devel, R-release
-* R-hub: Windows, macOS, Linux
+* R-hub: ubuntu-latest, macos-latest, windows-latest (R-devel)
 
 ## Downstream dependencies
 

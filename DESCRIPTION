@@ -24,11 +24,10 @@ Depends:
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
 Suggests: 
     devtools,
-    renv,
     spelling,
     testthat (>= 3.0.0)
 Language: en-US
 Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
